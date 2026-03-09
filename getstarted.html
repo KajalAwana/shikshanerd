@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Inquiry Form</title>
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f5f7fa;
+        padding: 30px;
+      }
+      .form-box {
+        max-width: 600px;
+        margin: auto;
+        background: #fff;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        text-align: center;
+        color: #333;
+      }
+      label {
+        display: block;
+        margin-top: 15px;
+      }
+      input,
+      select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+      button {
+        margin-top: 20px;
+        padding: 12px;
+        width: 100%;
+        background: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-box">
+      <h1>Get the career you have ever wished for!</h1>
+      <h2>
+        Fill out the form below and get the expert guidance within a few hours.
+      </h2>
+      <form action="submit.php" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email ID:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="contact">Contact No:</label>
+        <input
+          type="tel"
+          id="contact"
+          name="contact"
+          pattern="[0-9]{10}"
+          required
+        />
+
+        <label for="education">Highest Education:</label>
+        <input type="text" id="education" name="education" required />
+
+        <label for="program">Program Looking For:</label>
+        <input type="text" id="program" name="program" required />
+
+        <label for="location">Location:</label>
+        <input type="text" id="location" name="location" required />
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
